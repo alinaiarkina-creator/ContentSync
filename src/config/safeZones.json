@@ -1,0 +1,6 @@
+{
+  "instagram_reels": { "width": 1080, "height": 1920, "topMargin": 220, "bottomMargin": 380 },
+  "tiktok": { "width": 1080, "height": 1920, "topMargin": 180, "bottomMargin": 420 },
+  "threads": { "width": 1080, "height": 1350, "maxChars": 500 },
+  "facebook_stories": { "width": 1080, "height": 1920, "topMargin": 200, "bottomMargin": 340 }
+}
