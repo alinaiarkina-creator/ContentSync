@@ -22,4 +22,4 @@
   - Full-stack Developer
   - UX/UI Designer
   - QA Engineer
-- Media Upload & Crop Module (CS-3): in progress
+- Media Upload & Crop Module (CS-3): completed
